@@ -5,6 +5,7 @@
 
 ## 📢 Annonces
 
+* [🎄 Noël sur Dynastia](annonces/noel.md)
 * [🛍️ La nouvelle boutique](annonces/nouvelle-boutique.md)
 
 ## 📗 Fonctionnalités
