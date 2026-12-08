@@ -148,7 +148,7 @@ Avec le vol permanent, tu peux en plus acheter la **vitesse de vol** : niveau 2 
 Une lootbox est une boîte surprise : tu l'ouvres, et tu reçois un lot tiré au sort parmi ceux qu'elle contient. Elles s'ouvrent au **coffre des lootboxes**, au spawn.
 
 * Il existe **cinq lootboxes**, de **★** à **★★★★★** : plus il y a d'étoiles, plus les lots sont précieux.
-* Au-dessus, la **lootbox fabuleuse 👑** contient les lots les plus rares. Elle ne s'obtient **qu'en boutique**, et uniquement en joyaux.
+* Au-dessus, la **lootbox fabuleuse 👑** contient les lots les plus rares.
 * <mark style="color:yellow;">`/lootbox`</mark> ouvre ta réserve de lootboxes depuis n'importe où. Quand tu en ouvres une, tu es emmené devant le coffre pour assister au tirage.
 * **Clic droit** sur une lootbox pour voir **tout son contenu**, avec la chance de chaque lot. Tu peux consulter le contenu de chaque lootbox même sans en posséder.
 * Si ton inventaire est plein au moment de recevoir ton lot, il **t'attend au coffre** : rien n'est perdu.
@@ -177,28 +177,11 @@ Tu peux **fusionner** plusieurs lootboxes pour en obtenir une d'un rang au-dessu
 
 La fusion s'arrête à ★★★★★ : la lootbox fabuleuse ne s'obtient pas de cette façon.
 
-### <mark style="color:yellow;">Les gros lots</mark> <a href="#gros-lots" id="gros-lots"></a>
+### <mark style="color:yellow;">Les raretés</mark> <a href="#raretes" id="raretes"></a>
 
-Chaque lot a une **rareté**, qui indique sa valeur : Commun, Peu commun, Rare, Épique, Légendaire et, tout en haut, **Exceptionnelle**. Les plus beaux lots se cachent dans les lootboxes les plus hautes :
+Chaque lot a une **rareté**, qui indique sa valeur : Commun, Peu commun, Rare, Épique, Légendaire et, tout en haut, **Exceptionnelle**. Les plus beaux lots se cachent dans les lootboxes les plus hautes.
 
-| Lot | Rareté | Où le trouver |
-| --- | --- | --- |
-| 👑 **Grade VIPMax** | Exceptionnelle | Fabuleuse |
-| ⛏️ **Pioche Divine** | Exceptionnelle | Fabuleuse |
-| ⛏️ **Pioche de Dynastia** | Légendaire | ★★★★★ · Fabuleuse |
-| ☁️ **Vol permanent** | Légendaire | ★★★★★ · Fabuleuse |
-| 🎒 **Garder l'inventaire** à la mort | Légendaire | ★★★★★ · Fabuleuse |
-| 🌙 **Sans phantoms** | Légendaire | ★★★★★ · Fabuleuse |
-| ⛁ **1 000 crédits** | Légendaire | ★★★★★ · Fabuleuse |
-| 💰 **1 500 000 $** et **1 000 000 $** | Légendaire | ★★★★★ · Fabuleuse |
-| 💰 **750 000 $** | Légendaire | ★★★★ · ★★★★★ · Fabuleuse |
-| 💎 **512 blocs de diamant** | Légendaire | ★★★★★ · Fabuleuse |
-| 💎 **256 blocs de diamant** | Légendaire | ★★★★ · ★★★★★ |
-| ⬛ **32 blocs de netherite** | Légendaire | ★★★★★ · Fabuleuse |
-| ⬛ **16 blocs de netherite** | Légendaire | ★★★★ · ★★★★★ |
-| 🥚 **Œuf de dragon** | Légendaire | ★★★★★ · Fabuleuse |
-
-La chance exacte de chaque lot est affichée dans le contenu de la lootbox (clic droit dessus).
+Le contenu des lootboxes évolue régulièrement : pour connaître les lots du moment, fais un **clic droit** sur une lootbox. La chance exacte de chaque lot y est affichée.
 
 {% hint style="info" %}
 Un avantage que tu possèdes déjà — le vol permanent, par exemple — **ne peut pas sortir** de tes lootboxes : il est retiré de ton tirage, et sa chance est répartie entre les autres lots.
@@ -208,8 +191,8 @@ Un avantage que tu possèdes déjà — le vol permanent, par exemple — **ne p
 
 Certains lots n'existent qu'en **quelques exemplaires numérotés**. Une fois le dernier sorti, ils disparaissent des lootboxes pour de bon.
 
-* La **Pioche de Dynastia**, en <mark style="color:red;">20 exemplaires</mark>, dans la lootbox ★★★★★ et la fabuleuse.
-* La **Pioche Divine**, en <mark style="color:red;">5 exemplaires</mark>, uniquement dans la fabuleuse. Celui qui la gagne **choisit sa couleur** parmi 30.
+* Les **Objets de Dynastia**, en <mark style="color:red;">20 exemplaires</mark>, dans la lootbox ★★★★★ et la fabuleuse.
+* Les **Objets Divins**, en <mark style="color:red;">5 exemplaires</mark>, uniquement dans la fabuleuse. Celui qui en gagne un **choisit sa couleur** parmi 30.
 
 Ces objets s'échangent librement entre joueurs : leur numéro est inscrit sur l'objet, pas le nom de celui qui l'a gagné.
 
