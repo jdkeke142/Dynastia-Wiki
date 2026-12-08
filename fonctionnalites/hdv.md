@@ -43,7 +43,7 @@ Les clés ne peuvent pas être vendues à l'Hôtel des Ventes.
 
 ### Tes places de vente
 
-Chaque vente en ligne occupe **une place**, quel que soit son contenu : un objet seul, 36 stacks ou un lot. Tu commences avec <mark style="color:red;">5 places</mark>. Tes paliers de [Prestige](prestige.md), ton grade et les améliorations de la [boutique](../annonces/nouvelle-boutique.md#cumul) t'en donnent davantage, jusqu'à <mark style="color:red;">60 places</mark>.
+Chaque vente en ligne occupe **une place**, quel que soit son contenu : un objet seul, 36 stacks ou un lot. Tu commences avec <mark style="color:red;">5 places</mark>. Tes paliers de [Prestige](prestige.md), ton grade et les améliorations de la [boutique](boutique.md#cumul) t'en donnent davantage, jusqu'à <mark style="color:red;">60 places</mark>.
 
 ***
 

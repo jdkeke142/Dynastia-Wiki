@@ -44,7 +44,7 @@ Chaque pingouin ne compte qu'une fois par joueur. Si de nouveaux pingouins vienn
 
 ## <mark style="color:yellow;">La promo de Noël</mark> <a href="#promo" id="promo"></a>
 
-Du **1er au 31 décembre**, **tous les joyaux sont à -20 %** sur [boutique.dynastia.fr](https://boutique.dynastia.fr). Pour en savoir plus sur les joyaux et ce qu'ils permettent d'acheter, consulte la page de la [boutique](nouvelle-boutique.md).
+Du **1er au 31 décembre**, **tous les joyaux sont à -20 %** sur [boutique.dynastia.fr](https://boutique.dynastia.fr). Pour en savoir plus sur les joyaux et ce qu'ils permettent d'acheter, consulte la page de la [boutique](../fonctionnalites/boutique.md).
 
 ## <mark style="color:yellow;">Des lootboxes sous le sapin</mark> <a href="#lootboxes" id="lootboxes"></a>
 

@@ -32,7 +32,7 @@ Si tu supprimes ton warp, tu récupères les 10 000 $ dépensés pour sa créati
 
 ### <mark style="color:yellow;">Combien de warps ?</mark> <a href="#nombre" id="nombre"></a>
 
-Ton premier warp se débloque avec le prestige <mark style="color:red;">Initié</mark>. Les prestiges suivants, les grades VIP et les améliorations de la boutique t'en donnent davantage, et tout s'additionne. Le détail se trouve sur la page [Prestige](prestige.md) et dans [la nouvelle boutique](../annonces/nouvelle-boutique.md).
+Ton premier warp se débloque avec le prestige <mark style="color:red;">Initié</mark>. Les prestiges suivants, les grades VIP et les améliorations de la boutique t'en donnent davantage, et tout s'additionne. Le détail se trouve sur la page [Prestige](prestige.md) et sur la page [Boutique](boutique.md#cumul).
 
 ## <mark style="color:yellow;">Personnaliser ton warp</mark> <a href="#personnaliser" id="personnaliser"></a>
 
