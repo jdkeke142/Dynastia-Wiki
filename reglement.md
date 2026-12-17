@@ -120,19 +120,9 @@ Dans tout le règlement, ces termes ont le sens défini ici :
 <h2 align="center"><mark style="color:yellow;">9. Compensations et transferts de compte</mark></h2>
 
 * **R43** · **Les pertes en jeu** ne sont compensées qu'en cas de bug imputable au serveur, via ticket ; dans tous les autres cas, la protection des biens incombe à leur propriétaire.
-* **R44** · **Transferts de compte** : l'<mark style="color:red;">Administration</mark> peut migrer les données d'un compte vers un autre **uniquement si les deux appartiennent à la même personne**, dans les deux cas ci-dessous. Aucun transfert vers le compte d'une autre personne, même sur demande.
-* **R45** · **En cas de changement de pseudonyme**, le serveur conserve tout automatiquement, crédits et joyaux compris, sauf les dollars ($), transférés par l'<mark style="color:red;">Administration</mark> via un ticket précisant l'ancien et le nouveau pseudonyme.
-* **R46** · **En cas de compte perdu**, l'<mark style="color:red;">Administration</mark> peut migrer vers le nouveau compte du même joueur, sur ticket, uniquement les éléments ci-dessous. Tout le reste est définitivement perdu.
-
-| ✅ Transféré | ❌ Perdu |
-| --- | --- |
-| Inventaire et Ender Chest | Statistiques d'avancement vers le prestige suivant (kills, minage, crafts, objets...) |
-| Dollars ($) | Crédits |
-| Claims et les shops qu'ils contiennent | Votes et récompenses en attente |
-| Niveau de prestige atteint et rang VIP | Tout élément hors de la colonne « Transféré » |
-| Warps joueur | |
-
-_Ce périmètre est une limitation technique : au-delà de cette liste, une migration fiable n'est pas réalisable sans risque pour le serveur._
+* **R44** · **Transférer les données d'un compte vers un autre** est <mark style="color:red;">**impossible**</mark>, même si les deux comptes appartiennent à la même personne. Aucune demande en ce sens n'est acceptée.
+* **R45** · **En cas de changement de pseudonyme**, le serveur conserve tout automatiquement, dollars ($), crédits et joyaux compris.
+* **R46** · **En cas de compte perdu**, tout ce qu'il contenait est définitivement perdu : rien n'est restitué sur un nouveau compte.
 
 <p align="center"><img src=".gitbook/assets/sep-dynastia.png" alt=""></p>
 
